@@ -16,6 +16,20 @@ export const projectDetails = {
     technologies: ['Web', 'iOS', 'Real-time alerts', 'Crowdsourced coordination'],
     result: '1st Place at Engineering Projects in Community Service Season 8 and at the OISP Presentation Contest 2025; First Runner-Up at Bach Khoa Innovation 2026. Also recognized at InnoStars and Leave A Nest.', status: 'Ongoing · Flood-response platform',
   },
+  innate: {
+    number: '04', summary: 'An AI cybersecurity solution that detects suspicious interaction patterns to make digital transactions safer.',
+    contributions: ['Built INNATE with the Odylytics team, where I am a co-founder.', 'Presented the product on stage at MoMo Tech Contest 2026.'],
+    technical: 'INNATE treats how a person interacts as their signature. It uses AI to spot interaction patterns that look suspicious, so risky digital transactions can be caught.',
+    technologies: ['AI', 'Behavioral analytics', 'Cybersecurity'],
+    result: 'First Runner-Up at MoMo Tech Contest 2026.', status: 'Competition winner · AI cybersecurity',
+  },
+  movago: {
+    number: '05', summary: 'An AI freight invoice verification platform for freight forwarders.',
+    contributions: ['Built Movago with the Odylytics team, where I am a co-founder.', 'Took the product from idea to a working platform during the KTC Business Hackathon 2026.'],
+    technical: 'Movago extracts and standardises freight charges from PDF invoices and quotations, matches each line item against shipment records and approved rate cards, and flags discrepancies and duplicate invoices with traceable evidence so finance teams can decide payments faster.',
+    technologies: ['AI document extraction', 'PDF parsing', 'Invoice matching', 'Duplicate detection'],
+    result: '1st Place at the KTC Business Hackathon 2026 (K-College). The pilot target is a 30% cut in invoice processing time.', status: 'Hackathon winner · Logistics AI',
+  },
   'virtualdouble-ant': {
     number: '03', summary: 'A focus companion that works as a virtual body double for neurodivergent people during deep work.',
     contributions: ['Worked as a Backend & AI Developer.', 'Worked on the body-doubling features for neurodivergent users.', 'Used MediaPipe and on-device AI so the experience adapts to the person using it.'],

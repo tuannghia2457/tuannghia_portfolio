@@ -13,6 +13,30 @@ export const projects = [
     link: 'https://aquaguard.vn/',
     featured: true,
   },
+  {
+    number: '04',
+    title: 'INNATE',
+    type: 'AI cybersecurity',
+    description: 'An AI-powered cybersecurity solution that makes digital transactions safer by detecting suspicious interaction patterns.',
+    role: 'Co-Founder, Odylytics',
+    year: '2026',
+    tags: ['AI', 'CYBERSECURITY', 'BEHAVIORAL ANALYTICS'],
+    result: 'First Runner-Up, MoMo Tech Contest 2026',
+    link: 'https://innate.odylytics.com/',
+    featured: false,
+  },
+  {
+    number: '05',
+    title: 'Movago',
+    type: 'AI freight invoice verification',
+    description: 'An AI-powered platform that checks freight invoices against shipment records and approved rate cards for freight forwarders.',
+    role: 'Co-Founder, Odylytics',
+    year: '2026',
+    tags: ['AI', 'DOCUMENT EXTRACTION', 'LOGISTICS', 'FINTECH'],
+    result: '1st Place, KTC Business Hackathon 2026',
+    link: 'https://movago.odylytics.com/',
+    featured: false,
+  },
 
   {
     number: '03',
@@ -146,6 +170,8 @@ export const awards = [
   ['03', '1st Place', 'OISP Presentation Contest 2025', 'AquaGuard'],
   ['04', 'Finalist', 'InnoStars', 'AquaGuard'],
   ['05', 'Recognition', 'Leave A Nest', 'AquaGuard'],
+  ['06', 'First Runner-Up', 'MoMo Tech Contest 2026', 'INNATE'],
+  ['07', '1st Place', 'KTC Business Hackathon 2026', 'Movago'],
   ['06', 'Finalist', 'Accessibility Design Competition Hackathon 2026', 'VirtualDouble / ANT'],
 ]
 
