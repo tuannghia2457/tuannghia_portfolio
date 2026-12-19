@@ -36,10 +36,10 @@ export function Testimonials() {
 }
 
 // Compact certificate list: a small preview or PDF badge, the certificate type and event, and one link.
-export function Evidence() { return (<section id="evidence" className="evidence-section section-pad" aria-labelledby="evidence-title">
+export function Evidence({ project }) { const items = project ? evidence.filter(item => item.project === project) : evidence; return (<section id="evidence" className="evidence-section section-pad" aria-labelledby="evidence-title">
           <div className="evidence-header"><h2 id="evidence-title">Certificates</h2><p>Certificates from the competitions listed above.</p></div>
           <ul className="evidence-grid">
-            {evidence.map((item) => (
+            {items.map((item) => (
               <li className="evidence-card" key={`${item.title}-${item.type}`}>
                 {item.thumb ? <img className="evidence-thumb" src={item.thumb} alt="" width="72" height="51" loading="lazy" decoding="async" /> : <span className="evidence-thumb evidence-thumb-pdf mono" aria-hidden="true"><FileText size={18} strokeWidth={1.6} />PDF</span>}
                 <div className="evidence-card-body">

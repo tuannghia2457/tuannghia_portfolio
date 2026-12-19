@@ -69,9 +69,9 @@ test('Focused homepage, navigation, detail pages, and preserved information', as
   await page.getByRole('button', { name: 'Explore Individual Systems Joint Stock Company' }).click()
   await expect(page.locator('#company-detail-panel')).toContainText('satellite positioning')
   await page.goto('/projects'); await page.locator('summary').getByText('Awards & certificates', { exact: true }).click()
-  await expect(page.locator('.evidence-card')).toHaveCount(4)
+  await expect(page.locator('.evidence-card')).toHaveCount(6)
   for (const link of await page.locator('.evidence-card-body a').evaluateAll(links => links.map(link => link.getAttribute('href')))) expect((await page.request.get(link)).status()).toBe(200)
-  await expect(page.locator('.evidence-card img.evidence-thumb')).toHaveCount(4)
+  await expect(page.locator('.evidence-card img.evidence-thumb')).toHaveCount(6)
   for (const src of await page.locator('.evidence-card img.evidence-thumb').evaluateAll(images => images.map(image => image.getAttribute('src')))) expect((await page.request.get(src)).status()).toBe(200)
   for (const slug of ['aquaguard', 'virtualdouble-ant']) { await page.goto(`/projects/${slug}`); await expect(page.getByRole('heading', { name: 'Technical approach' })).toBeVisible() }
   await page.goto('/research'); await expect(page.locator('.research-card')).toHaveCount(2)

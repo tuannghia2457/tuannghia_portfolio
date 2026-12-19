@@ -4,7 +4,7 @@ import HomePortrait from './HomePortrait'
 import Education from '../components/Education'
 import CourseCertificates from '../components/CourseCertificates'
 import { Background, Experience, Companies, Testimonials, Awards, Evidence, Skills, ContactInfo } from './SupportingSections'
-import { projects, ielts, awards } from '../portfolio-data'
+import { projects, ielts, awards, evidence } from '../portfolio-data'
 import { projectDetails, projectOrder } from '../project-details'
 import { research } from '../research'
 import { profile } from '../profile'
@@ -108,7 +108,7 @@ export function ProjectDetail() {
         </section>
       </aside>
     </div>
-    {slug === 'aquaguard' && <details className="project-evidence"><summary>Project certificates</summary><Evidence /></details>}
+    {evidence.some(item => item.project === slug) && <details className="project-evidence"><summary>Project certificates</summary><Evidence project={slug} /></details>}
     <div className="detail-navigation"><Link to="/projects" className="text-link"><ArrowLeft size={16} /> More projects</Link><Link to="/#contact" className="text-link">Discuss this work <ArrowUpRight size={16} /></Link></div>
   </article>
 }

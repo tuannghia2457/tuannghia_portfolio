@@ -10,9 +10,21 @@ test('43030 portfolio maps five goals to plan, work and evidence, and stays out 
   await expect(page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link')).toHaveCount(5)
   const epics = page.locator('#goal-1').getByRole('link', { name: /EPICS 8/ })
   expect((await page.request.get(await epics.getAttribute('href'))).ok()).toBeTruthy()
-  await page.locator('#goal-2').getByRole('link', { name: /MoMo Tech Contest/ }).click()
+  await page.locator('#goal-2').getByRole('link', { name: /Innate project page/ }).click()
   await expect(page).toHaveURL(/\/projects\/innate$/)
   await page.goto('/43030')
   await page.setViewportSize({ width: 320, height: 800 })
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
+})
+test('Innate and Movago detail pages show only their own certificate, and Innate is not written in capitals', async ({ page }) => {
+  for (const [slug, name] of [['innate', 'MoMo Tech Contest 2026'], ['movago', 'K-Tech College 2026 Hackathon']]) {
+    await page.goto(`/projects/${slug}`)
+    await page.getByText('Project certificates', { exact: true }).click()
+    await expect(page.locator('.evidence-card')).toHaveCount(1)
+    await expect(page.locator('.evidence-card h3')).toHaveText(name)
+    expect((await page.request.get(await page.locator('.evidence-card-body a').getAttribute('href'))).ok()).toBeTruthy()
+  }
+  await page.goto('/projects')
+  await expect(page.locator('main')).not.toContainText('INNATE')
+  await expect(page.getByRole('heading', { name: 'Innate', exact: true })).toBeVisible()
 })

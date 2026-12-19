@@ -46,7 +46,8 @@ export const learningPlan = {
       evidence: [
         { text: 'Cisco Networking Academy, Introduction to Cybersecurity', date: '20 Oct 2026', ref: 'A2' },
         { text: 'Innate, live product', href: 'https://innate.odylytics.com' },
-        { text: 'MoMo Tech Contest 2026, Student Track, Second Prize', date: '15 Dec 2026', to: '/projects/innate', ref: 'A11' },
+        { text: 'MoMo Tech Contest 2026, Student Track, Second Prize (PDF)', date: '15 Dec 2026', href: pdf('MoMo26/TD26-6NVNM4-2.pdf'), ref: 'A11' },
+        { text: 'Innate project page', to: '/projects/innate' },
       ],
       gap: 'I did not complete the UTS module or a formal security review process, so I place myself at SFIA Level 2, not higher.',
     },
@@ -61,7 +62,9 @@ export const learningPlan = {
       evidence: [
         { text: 'Boot.dev: Learn Git, Learn Linux', date: '24–26 Jul 2026', ref: 'A5–A6' },
         { text: 'Boot.dev: Python, OOP in Python, Functional Programming in Python', date: '23 Jul – 20 Aug 2026', ref: 'A7–A9' },
-        { text: 'Movago, live product', href: 'https://movago.odylytics.com', ref: 'A12' },
+        { text: 'Movago, live product', href: 'https://movago.odylytics.com' },
+        { text: 'K-Tech College 2026 Hackathon, First Place (PDF)', date: '26 Nov 2026', href: pdf('KTech26/KTech-Hackathon26_1st-Prize_Certificate.pdf'), ref: 'A12' },
+        { text: 'Movago project page', to: '/projects/movago' },
         { text: 'Innate, live product', href: 'https://innate.odylytics.com' },
         { text: 'VNX / IVS experience', to: '/experience' },
         { text: 'GitHub profile', href: 'https://github.com/tuannghia2457' },
@@ -100,8 +103,8 @@ export const learningPlan = {
     },
   ],
   recognition: [
-    { result: 'Second Prize, Student Track', event: 'MoMo Tech Contest 2026', project: 'Innate', date: '15 Dec 2026', ref: 'A11' },
-    { result: 'First Place, AI for Business Innovation', event: 'K-Tech College 2026 Hackathon', project: 'Movago', date: '26 Nov 2026', ref: 'A12' },
+    { result: 'Second Prize, Student Track', event: 'MoMo Tech Contest 2026', project: 'Innate', date: '15 Dec 2026', ref: 'A11', href: pdf('MoMo26/TD26-6NVNM4-2.pdf') },
+    { result: 'First Place, AI for Business Innovation', event: 'K-Tech College 2026 Hackathon', project: 'Movago', date: '26 Nov 2026', ref: 'A12', href: pdf('KTech26/KTech-Hackathon26_1st-Prize_Certificate.pdf') },
     { result: 'Second Prize, University Category', event: 'Bach Khoa Innovation 2026', project: 'AquaGuard', date: '26 Oct 2026', ref: 'A16' },
     { result: 'Certificate of Achievement', event: 'EPICS 8, ASU and Dow Vietnam', project: 'AquaGuard', date: '8 May 2026', ref: 'A13', href: pdf('EPICS8/HCMUT%20-%20AquaGuard_Nghia.pdf') },
     { result: 'First Prize', event: 'HCMUT OISP Presentation Contest 2025', project: 'AquaGuardian', date: '2025', ref: 'A14', href: pdf('OPC25/First%20Prize_AquaGuardian.pdf') },

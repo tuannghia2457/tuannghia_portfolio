@@ -18,8 +18,8 @@ export const projectDetails = {
   },
   innate: {
     number: '04', summary: 'An AI cybersecurity solution that detects suspicious interaction patterns to make digital transactions safer.',
-    contributions: ['Built INNATE as Chief Technology Officer of the Odylytics team.', 'Presented the product on stage at MoMo Tech Contest 2026.'],
-    technical: 'INNATE treats how a person interacts as their signature. It uses AI to spot interaction patterns that look suspicious, so risky digital transactions can be caught.',
+    contributions: ['Built Innate as Chief Technology Officer of the Odylytics team.', 'Presented the product on stage at MoMo Tech Contest 2026.'],
+    technical: 'Innate treats how a person interacts as their signature. It uses AI to spot interaction patterns that look suspicious, so risky digital transactions can be caught.',
     technologies: ['AI', 'Behavioral analytics', 'Cybersecurity'],
     result: 'First Runner-Up at MoMo Tech Contest 2026.', status: 'Competition winner · AI cybersecurity',
   },

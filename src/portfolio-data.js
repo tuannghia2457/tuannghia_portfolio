@@ -15,7 +15,7 @@ export const projects = [
   },
   {
     number: '04',
-    title: 'INNATE',
+    title: 'Innate',
     type: 'AI cybersecurity',
     description: 'An AI-powered cybersecurity solution that makes digital transactions safer by detecting suspicious interaction patterns.',
     role: 'Co-Founder & CTO, Odylytics',
@@ -170,13 +170,14 @@ export const awards = [
   ['03', '1st Place', 'OISP Presentation Contest 2025', 'AquaGuard'],
   ['04', 'Finalist', 'InnoStars', 'AquaGuard'],
   ['05', 'Recognition', 'Leave A Nest', 'AquaGuard'],
-  ['06', 'First Runner-Up', 'MoMo Tech Contest 2026', 'INNATE'],
+  ['06', 'First Runner-Up', 'MoMo Tech Contest 2026', 'Innate'],
   ['07', '1st Place', 'KTC Business Hackathon 2026', 'Movago'],
   ['06', 'Finalist', 'Accessibility Design Competition Hackathon 2026', 'VirtualDouble / ANT'],
 ]
 
 export const evidence = [
   {
+    project: 'aquaguard',
     title: 'EPICS Season 8',
     type: 'First prize team certificate',
     description: 'First Prize Winning Team certificate for Team HCMUT AquaGuard from Arizona State University and Dow Vietnam, May 2026.',
@@ -186,6 +187,7 @@ export const evidence = [
     linkLabel: 'Open EPICS certificate',
   },
   {
+    project: 'aquaguard',
     title: 'EPICS Season 8',
     type: 'Personal certificate',
     description: 'Certificate of Achievement awarded to me for my efforts in the EPICS program, May 2026.',
@@ -195,6 +197,7 @@ export const evidence = [
     linkLabel: 'Open personal certificate',
   },
   {
+    project: 'aquaguard',
     title: 'OISP Presentation Contest 2025',
     type: 'First prize certificate',
     description: 'AquaGuardian recognition from the OISP Presentation Contest 2025 materials.',
@@ -204,6 +207,7 @@ export const evidence = [
     linkLabel: 'Open OISP Presentation Contest certificate',
   },
   {
+    project: 'aquaguard',
     title: 'OISP Presentation Contest 2025',
     type: 'Golden Ticket',
     description: 'A second recognition from the AquaGuardian OISP Presentation Contest materials.',
@@ -211,6 +215,26 @@ export const evidence = [
     thumb: '/images/optimized/oisp-golden-ticket.jpg',
     link: '/images/competitions-certifications/OPC25/Golden%20Ticket_AquaGuardian.pdf',
     linkLabel: 'Open Golden Ticket',
+  },
+  {
+    project: 'innate',
+    title: 'MoMo Tech Contest 2026',
+    type: 'Second prize, Student Track',
+    description: 'Second Prize certificate of excellence in the MoMo Tech Contest 2026 Student Track, awarded to team Odylytics for Innate, December 2026.',
+    preview: '/images/competitions-certifications/MoMo26/TD26-6NVNM4-2_page-0001.jpg',
+    thumb: '/images/optimized/momo-certificate.jpg',
+    link: '/images/competitions-certifications/MoMo26/TD26-6NVNM4-2.pdf',
+    linkLabel: 'Open MoMo Tech Contest certificate',
+  },
+  {
+    project: 'movago',
+    title: 'K-Tech College 2026 Hackathon',
+    type: 'First place certificate',
+    description: 'First Place in the Hackathon: AI For Business Innovation at K-Tech College 2026 for Movago, November 2026.',
+    preview: '/images/competitions-certifications/KTech26/KTech-Hackathon26_1st-Prize_Certificate.jpg',
+    thumb: '/images/optimized/ktech-certificate.jpg',
+    link: '/images/competitions-certifications/KTech26/KTech-Hackathon26_1st-Prize_Certificate.pdf',
+    linkLabel: 'Open K-Tech College Hackathon certificate',
   },
 ]
 
