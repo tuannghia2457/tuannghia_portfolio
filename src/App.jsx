@@ -9,6 +9,7 @@ import { Home, ExperiencePage, Projects, ProjectDetail, Research, ResearchDetail
 
 const SmileDemo = lazy(() => import('./components/SmileDemo'))
 const AdminPage = lazy(() => import('./pages/AdminPage'))
+const LearningPlanPage = lazy(() => import('./pages/LearningPlan'))
 // Redirect sources share their target's key so a redirect never plays a second curtain.
 const transitionKeys = { '/about': '/experience', '/contact': '/', '/projects/pothole-surface-reconstruction': '/experience' }
 const transitionKey = pathname => transitionKeys[pathname] || pathname
@@ -37,7 +38,7 @@ function Shell() {
   useEffect(() => {
     setMenuOpen(false)
     const label = location.pathname.split('/')[1] || 'Home'
-    document.title = `${label.charAt(0).toUpperCase() + label.slice(1)} — ${profile.displayName} · Computer Vision & AI`
+    document.title = `${label.charAt(0).toUpperCase() + label.slice(1).replace(/-/g, ' ')} — ${profile.displayName} · Computer Vision & AI`
     if (shownKey.current === pageKey) settle()
   }, [location.pathname, location.hash])
   const onExitComplete = () => { shownKey.current = transitionKey(locationRef.current.pathname); settle() }
@@ -62,6 +63,7 @@ function Shell() {
       <Route path="/projects/pothole-surface-reconstruction" element={<Navigate to="/experience#ivs-pothole-milestone" replace />} /><Route path="/projects" element={<Projects />} /><Route path="/projects/:slug" element={<ProjectDetail />} />
       <Route path="/research" element={<Research />} /><Route path="/research/:slug" element={<ResearchDetail />} />
       <Route path="/education" element={<EducationPage />} />
+      <Route path="/learning-plan" element={<Suspense fallback={<div className="section-pad" role="status">Loading…</div>}><LearningPlanPage /></Suspense>} />
       <Route path="/contact" element={<Navigate to="/#contact" replace />} />
       <Route path="/admin" element={<Suspense fallback={<div className="section-pad" role="status">Loading…</div>}><AdminPage /></Suspense>} />
       <Route path="*" element={<NotFound />} />

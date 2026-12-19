@@ -1,0 +1,23 @@
+.lp-pathway { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 32px; max-width: 930px; list-style: none; padding: 0; }
+.lp-pathway li { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: var(--line); border-radius: var(--radius); background: var(--surface); }
+.lp-pathway li .mono, .lp-pathway li > span:last-child { color: var(--muted-foreground); font-size: var(--text-sm); }
+.lp-pathway li .mono { font-size: var(--text-xs); }
+.lp-goals { display: grid; gap: 18px; padding-block: 48px; }
+.lp-goal { padding: 26px; border: var(--line); border-radius: var(--radius); background: var(--surface); }
+.lp-goal-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 16px; }
+.lp-goal-head h2 { flex: 1 1 260px; font-size: var(--text-xl); line-height: var(--leading-snug); font-weight: var(--weight-semibold); letter-spacing: var(--tracking-heading); }
+.lp-number { color: var(--accent-foreground); }
+.lp-why { margin-block: 14px 18px; max-width: 760px; color: var(--muted-foreground); font-size: var(--text-sm); line-height: var(--leading-body); }
+.lp-evidence { display: grid; gap: 8px; padding: 18px 0 0; margin: 0; list-style: none; border-top: var(--line); font-size: var(--text-sm); line-height: var(--leading-body); }
+.lp-evidence-link { text-decoration: none; }
+.lp-evidence-link:hover { text-decoration: underline; text-decoration-color: var(--primary); }
+.lp-evidence-link svg { vertical-align: middle; }
+.lp-date, .lp-ref { color: var(--muted-foreground); }
+.lp-gap { margin-top: 18px; padding: 12px 14px; background: var(--surface-alt); border-radius: var(--radius); font-size: var(--text-sm); line-height: var(--leading-body); }
+.lp-gap .mono { display: block; margin-bottom: 4px; color: var(--muted-foreground); }
+.lp-next { padding-block: 48px 65px; border-top: var(--line); }
+.lp-next h2 { margin-block: 16px 24px; font-size: var(--text-3xl); line-height: var(--leading-heading); font-weight: var(--weight-bold); letter-spacing: var(--tracking-heading); }
+.lp-next ol { display: grid; gap: 12px; padding: 0; margin: 0; list-style: none; max-width: 860px; }
+.lp-next li { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding-bottom: 12px; border-bottom: var(--line); font-size: var(--text-sm); line-height: var(--leading-body); }
+.lp-next li .mono { color: var(--accent-foreground); }
+@media (max-width: 650px) { .lp-pathway { grid-template-columns: 1fr; } .lp-goal { padding: 22px; } .lp-next li { grid-template-columns: 1fr; gap: 4px; } }

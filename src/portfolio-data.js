@@ -255,6 +255,21 @@ export const education = [
 
 export const courseCertificates = [
   {
+    id: 'helsinki-ethics-of-ai', title: 'Ethics of AI (2 ECTS)',
+    issuer: 'University of Helsinki', issued: 'November 2026',
+    skills: ['AI ethics', 'Fairness', 'Privacy'], credentialUrl: null,
+  },
+  {
+    id: 'pytorch-for-deep-learning', title: 'PyTorch for Deep Learning Professional Certificate',
+    issuer: 'DeepLearning.AI', issued: 'October 2026',
+    skills: ['PyTorch', 'Deep Learning', 'Computer Vision'], credentialUrl: null,
+  },
+  {
+    id: 'cisco-intro-cybersecurity', title: 'Introduction to Cybersecurity',
+    issuer: 'Cisco Networking Academy', issued: 'October 2026',
+    skills: ['Cybersecurity', 'Threats and defence'], credentialUrl: null,
+  },
+  {
     id: 'rag-introduction', title: 'Hands-On AI: Introduction to Retrieval-Augmented Generation (RAG)',
     issuer: 'LinkedIn', issued: 'September 2026',
     skills: ['Artificial Intelligence', 'Retrieval-Augmented Generation (RAG)'], credentialUrl: null,
@@ -263,6 +278,11 @@ export const courseCertificates = [
     id: 'azure-ai-essentials', title: 'Microsoft Azure AI Essentials Professional Certificate',
     issuer: 'Microsoft and LinkedIn', issued: 'September 2026',
     skills: ['Machine Learning', 'Azure AI Studio'], credentialUrl: null,
+  },
+  {
+    id: 'bootdev-foundations', title: 'Learn Git, Learn Linux, Python, OOP and Functional Programming in Python (5 courses)',
+    issuer: 'Boot.dev', issued: 'August 2026',
+    skills: ['Git', 'Linux', 'Python'], credentialUrl: null,
   },
 ]
 
