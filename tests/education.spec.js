@@ -41,7 +41,7 @@ test('Academic achievements live under Education while Projects show only extern
   await expect(page.locator('#about')).toHaveCount(0)
   await page.goto('/projects')
   await page.locator('summary').getByText('Awards & certificates', { exact: true }).click()
-  await expect(page.locator('.award-item')).toHaveCount(6)
+  await expect(page.locator('.award-item')).toHaveCount(8)
   await expect(page.locator('.awards-section')).toContainText('Accessibility Design Competition Hackathon')
   await expect(page.locator('.awards-section')).not.toContainText('Dean')
   await expect(page.locator('.evidence-card')).toHaveCount(4)

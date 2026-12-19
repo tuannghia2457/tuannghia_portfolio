@@ -3,7 +3,7 @@ test('Recognition rows stay compact, show only name and result, and link to thei
   await page.goto('/projects')
   await page.locator('summary').getByText('Awards & certificates', { exact: true }).click()
   const panel = page.locator('.recognition-panel'), cards = panel.locator('.recognition-item')
-  await expect(cards).toHaveCount(6)
+  await expect(cards).toHaveCount(8)
   await expect(panel).not.toContainText('Dean')
   await expect(panel.getByRole('heading', { name: 'Bach Khoa Innovation' })).toBeVisible()
   await expect(cards.first()).toHaveText(/Bach Khoa Innovation 2026\s*First Runner-Up/)

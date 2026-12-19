@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 
 test('Pothole research is a company milestone rather than a personal project', async ({ page }) => {
   await page.goto('/projects')
-  await expect(page.locator('.curated-card')).toHaveCount(2)
+  await expect(page.locator('.curated-card')).toHaveCount(4)
   await expect(page.locator('main')).not.toContainText('Pothole Surface Reconstruction')
   await page.goto('/projects/pothole-surface-reconstruction')
   await expect(page).toHaveURL(/\/experience#ivs-pothole-milestone$/)
@@ -55,7 +55,7 @@ test('Focused homepage, navigation, detail pages, and preserved information', as
   const errors = []; page.on('pageerror', error => errors.push(error.message))
   await page.goto('/')
   await expect(page.locator('h1')).toHaveCount(1)
-  await expect(page.locator('.curated-card')).toHaveCount(2)
+  await expect(page.locator('.curated-card')).toHaveCount(4)
   await expect(page.locator('#experience')).toHaveCount(0)
   await expect(page.locator('.site-header nav a')).toHaveCount(5)
   expect(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--background').trim())).toBe('#0D0D0D')

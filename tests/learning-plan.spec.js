@@ -1,13 +1,18 @@
 import { test, expect } from '@playwright/test'
-test('Learning plan page maps five goals to evidence and stays out of the main navigation', async ({ page }) => {
+test('43030 portfolio maps five goals to plan, work and evidence, and stays out of the main navigation', async ({ page }) => {
   await page.goto('/learning-plan')
-  await expect(page.getByRole('heading', { level: 1, name: 'Learning plan 2026.' })).toBeVisible()
+  await expect(page).toHaveURL(/\/43030$/)
+  await expect(page.getByRole('heading', { level: 1, name: 'Professional learning portfolio.' })).toBeVisible()
   await expect(page.locator('.lp-goal')).toHaveCount(5)
+  for (const goal of await page.locator('.lp-goal').all()) await expect(goal.locator('.lp-block h3')).toHaveText(['Planned (A1)', 'What I did', 'Evidence'])
+  await expect(page.locator('.lp-awards li')).toHaveCount(6)
   await expect(page.locator('#next li')).toHaveCount(5)
   await expect(page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link')).toHaveCount(5)
-  await page.getByRole('link', { name: /MoMo Tech Contest/ }).click()
+  const epics = page.locator('#goal-1').getByRole('link', { name: /EPICS 8/ })
+  expect((await page.request.get(await epics.getAttribute('href'))).ok()).toBeTruthy()
+  await page.locator('#goal-2').getByRole('link', { name: /MoMo Tech Contest/ }).click()
   await expect(page).toHaveURL(/\/projects\/innate$/)
-  await page.goto('/learning-plan')
+  await page.goto('/43030')
   await page.setViewportSize({ width: 320, height: 800 })
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
 })

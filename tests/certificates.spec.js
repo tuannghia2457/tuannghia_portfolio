@@ -10,7 +10,7 @@ test('Online courses have their own Education section with accurate records and 
   await expect(section.locator('.course-certificate-topline')).toHaveText(['Issued November 2026', 'Issued October 2026', 'Issued October 2026', 'Issued September 2026', 'Issued September 2026', 'Issued August 2026'])
   await expect(section).not.toContainText('Dean')
   await expect(section.getByRole('link', { name: 'View certificate' })).toHaveCount(0)
-  await expect(section.getByRole('link', { name: /2026 learning plan/ })).toHaveAttribute('href', '/learning-plan')
+  await expect(section.getByRole('link', { name: /2026 learning plan/ })).toHaveAttribute('href', '/43030')
   await page.setViewportSize({ width: 320, height: 800 })
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBeTruthy()
   await page.goto('/projects'); await expect(page.locator('#certificates')).toHaveCount(0)
